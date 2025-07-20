@@ -1,5 +1,4 @@
-Welcome to the ExpoCENFO-2025 wiki!
-Título del Proyecto:
+Welcome to the ExpoCENFO-2025 wiki!Título del Proyecto:
 Asistente Educativo Inclusivo con ESP32 y Inteligencia Artificial
 
 Resumen del Proyecto:
