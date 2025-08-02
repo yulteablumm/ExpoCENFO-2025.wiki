@@ -1,4 +1,4 @@
-**Requisitos previos**   
+## Requisitos previos  
 - Dispositivo ESP32 con WiFi.
    - Navegador moderno compatible con HTML5 y JavaScript.
    - ESP32 DevKit
